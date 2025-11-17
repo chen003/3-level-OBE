@@ -112,6 +112,15 @@ python examples.py 4  # Rabi oscillations
 python examples.py 5  # Parameter scan
 ```
 
+### Run custom parameters example:
+```bash
+python example_custom_parameters.py 1  # Single run
+python example_custom_parameters.py 2  # Scan over Delta_E
+python example_custom_parameters.py 3  # Scan over preparation detuning
+```
+
+This example demonstrates initial state preparation via detuned Rabi oscillation, creating a coherent superposition between levels 1 and 2.
+
 ### Example 1: Basic Three-Level System
 Demonstrates a simple case with moderate coupling strengths and equal relaxation rates.
 
